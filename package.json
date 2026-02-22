@@ -1,0 +1,12 @@
+{
+  "name": "splitfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Beka (https://github.com/thisisbeka)",
+  "description": "Разделение общих расходов с учётом участников каждой покупки и расчётом переводов."
+}

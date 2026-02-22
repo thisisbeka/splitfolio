@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img">
+<title>Splitfolio</title>
+<g font-family="Arial,Helvetica,sans-serif">
+<rect x="0" y="0" width="1200" height="260" rx="26" fill="#192d2b" opacity="1"/>
+<rect x="55" y="52" width="25" height="17" rx="8" fill="#aff37a" opacity="1"/>
+<text x="96" y="68" font-size="20" font-weight="700" fill="#f1ffeb" letter-spacing="3">EXPENSES  /  RUB</text>
+<text x="51" y="157" font-size="81" font-weight="700" fill="#f1ffeb" letter-spacing="-2">Splitfolio</text>
+<text x="57" y="213" font-size="21" font-weight="600" fill="#f1ffeb" letter-spacing="2">WEB</text>
+<g transform="translate(752 0)"><rect x="63" y="32" width="302" height="53" rx="26" fill="#f1ffeb" opacity="0.1"/><circle cx="92" cy="58" r="15" fill="#aff37a" opacity="1"/><rect x="127" y="52" width="83" height="12" rx="6" fill="#f1ffeb" opacity="0.7"/><path d="M308 58h25" fill="none" stroke="#aff37a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M320 46v24" fill="none" stroke="#aff37a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><rect x="63" y="104" width="302" height="53" rx="26" fill="#f1ffeb" opacity="0.1"/><circle cx="92" cy="130" r="15" fill="#f1ffeb" opacity="1"/><rect x="127" y="124" width="136" height="12" rx="6" fill="#f1ffeb" opacity="0.7"/><path d="M308 130h25" fill="none" stroke="#aff37a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><rect x="63" y="176" width="302" height="53" rx="26" fill="#f1ffeb" opacity="0.1"/><circle cx="92" cy="202" r="15" fill="#aff37a" opacity="1"/><rect x="127" y="196" width="113" height="12" rx="6" fill="#f1ffeb" opacity="0.7"/><path d="M308 202h25" fill="none" stroke="#aff37a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/><path d="M320 190v24" fill="none" stroke="#aff37a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g>
+</g></svg>

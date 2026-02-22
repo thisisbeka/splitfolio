@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Splitfolio · Общие расходы</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="ledger.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><strong><i>÷</i> Splitfolio</strong><button id="demo">Пример</button><button id="clear">Новый счёт</button></header>
+<main>
+<section id="summary">
+  <div><small>Общий счёт</small><h1 id="total"></h1></div><div id="balances"></div>
+</section>
+<div class="panels">
+<section>
+  <h2>Компания</h2>
+  <form id="add-person" class="line"><input required id="person" maxlength="32" aria-label="Имя участника" placeholder="Имя участника"><button>Добавить</button></form>
+  <h2>Записать расход</h2>
+  <form id="add-expense">
+    <label>Покупка<input required maxlength="64" id="label" placeholder="Билеты в музей"></label>
+    <div class="line">
+      <label>Сумма, ₽<input required id="cost" inputmode="decimal" placeholder="0,00"></label>
+      <label>Кто оплатил<select id="payer" required></select></label>
+    </div>
+    <fieldset><legend>Делим между</legend><div id="members"></div></fieldset>
+    <button class="accent">＋ Сохранить расход</button>
+  </form>
+  <p role="status" id="message"></p>
+</section>
+<div>
+  <section><h2>Кто кому переводит</h2><div id="transfers"></div><button id="download">Скачать расчёт ↓</button></section>
+  <section><h2>История расходов</h2><div id="expenses"></div></section>
+</div>
+</div>
+<footer>Один счёт · Данные хранятся в этом браузере <span id="warning" role="alert"></span></footer>
+</main>
+</body>
+</html>
